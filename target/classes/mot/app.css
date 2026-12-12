@@ -1,0 +1,139 @@
+/* Palette: blue ink + MOT colors (concept blue, procedure green, principle red) */
+.root {
+    -mot-bg: #F2F4FA;
+    -mot-panel: #FFFFFF;
+    -mot-border: #E1E5F0;
+    -mot-text: #1B2036;
+    -mot-muted: #7B839F;
+    -mot-accent: #3E63DD;
+    -mot-accent-soft: #E6ECFF;
+    -mot-canvas: #F9FAFD;
+    -mot-danger: #D64545;
+    -fx-background-color: -mot-bg;
+    -fx-font-family: "Segoe UI", "Inter", "Helvetica Neue", Arial;
+    -fx-font-size: 13px;
+}
+.root.dark {
+    -mot-bg: #11131B;
+    -mot-panel: #1A1E2A;
+    -mot-border: #2A3042;
+    -mot-text: #E7EAF5;
+    -mot-muted: #8A92AE;
+    -mot-accent: #7C93FF;
+    -mot-accent-soft: #263055;
+    -mot-canvas: #151822;
+    -mot-danger: #FF7A7A;
+}
+
+.label { -fx-text-fill: -mot-text; }
+.muted { -fx-text-fill: -mot-muted; }
+.small { -fx-text-fill: -mot-muted; -fx-font-size: 11px; -fx-font-weight: bold; }
+.logo { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: -mot-accent; }
+.card-title { -fx-font-size: 15px; -fx-font-weight: bold; }
+.badge {
+    -fx-background-color: -mot-accent-soft; -fx-text-fill: -mot-accent;
+    -fx-background-radius: 8; -fx-padding: 3 10; -fx-font-weight: bold;
+}
+.node-label { -fx-text-fill: #1B2036; -fx-font-weight: bold; -fx-font-size: 12px; }
+
+/* Barres et cartes */
+.pill {
+    -fx-background-color: -mot-panel; -fx-background-radius: 24;
+    -fx-border-color: -mot-border; -fx-border-radius: 24;
+    -fx-padding: 7 14;
+    -fx-effect: dropshadow(gaussian, rgba(25,35,70,0.10), 14, 0, 0, 3);
+}
+.card {
+    -fx-background-color: -mot-panel; -fx-background-radius: 18;
+    -fx-border-color: -mot-border; -fx-border-radius: 18;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(25,35,70,0.12), 18, 0, 0, 4);
+}
+.statusbar { -fx-padding: 9 22; }
+
+/* Boutons */
+.button, .menu-button, .toggle-button {
+    -fx-background-color: transparent; -fx-background-radius: 12;
+    -fx-text-fill: -mot-text; -fx-padding: 6 11; -fx-cursor: hand;
+}
+.button:hover, .menu-button:hover, .toggle-button:hover { -fx-background-color: -mot-accent-soft; }
+.toggle-button:selected { -fx-background-color: -mot-accent; -fx-text-fill: white; }
+.menu-button .label { -fx-text-fill: -mot-text; }
+.button.primary { -fx-background-color: -mot-accent; -fx-text-fill: white; }
+.button.danger { -fx-text-fill: -mot-danger; -fx-background-color: rgba(214,69,69,0.10); }
+.separator:vertical .line { -fx-border-color: -mot-border; -fx-border-width: 0 0 0 1; }
+
+.swatch-btn {
+    -fx-min-width: 22; -fx-min-height: 22; -fx-max-width: 22; -fx-max-height: 22;
+    -fx-padding: 0; -fx-background-radius: 7; -fx-border-radius: 7;
+    -fx-border-color: rgba(27,32,54,0.25); -fx-border-width: 1.2;
+}
+
+/* Champs */
+.text-field, .text-area, .color-picker {
+    -fx-background-color: -mot-bg; -fx-background-radius: 10;
+    -fx-border-color: -mot-border; -fx-border-radius: 10;
+    -fx-text-fill: -mot-text; -fx-prompt-text-fill: -mot-muted;
+}
+.text-field { -fx-padding: 7 10; }
+.text-area .content { -fx-background-color: -mot-bg; -fx-background-radius: 10; }
+.text-field:focused, .text-area:focused { -fx-border-color: -mot-accent; }
+.color-picker { -fx-color-label-visible: false; }
+
+/* Listes */
+.list-view { -fx-background-color: transparent; -fx-padding: 0; }
+.list-cell { -fx-background-color: transparent; -fx-background-radius: 10; -fx-padding: 8 10; }
+.list-cell:filled:hover { -fx-background-color: -mot-bg; }
+.list-cell:filled:selected { -fx-background-color: -mot-accent-soft; }
+.cell-title { -fx-font-weight: bold; }
+.cell-sub { -fx-text-fill: -mot-muted; -fx-font-size: 11px; }
+
+/* Onglets */
+.tab-pane > .tab-header-area > .tab-header-background { -fx-opacity: 0; }
+.tab-pane > .tab-header-area { -fx-padding: 0; }
+.tab { -fx-background-color: transparent; -fx-background-radius: 10; -fx-padding: 5 12; }
+.tab:selected { -fx-background-color: -mot-accent-soft; }
+.tab .tab-label { -fx-text-fill: -mot-muted; }
+.tab:selected .tab-label { -fx-text-fill: -mot-accent; -fx-font-weight: bold; }
+.tab-pane > .tab-content-area { -fx-padding: 0; }
+.tab-pane:focused > .tab-header-area > .headers-region > .tab:selected .focus-indicator { -fx-border-color: transparent; }
+
+/* Canevas */
+.canvas-scroll { -fx-background-color: transparent; -fx-padding: 0; }
+.canvas-scroll > .viewport { -fx-background-color: -mot-canvas; }
+.scroll-bar { -fx-background-color: transparent; }
+.scroll-bar .thumb { -fx-background-color: -mot-border; -fx-background-radius: 8; }
+.scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-padding: 0; }
+
+/* Niveaux : fil d'Ariane et indicateur de sous-modele */
+.crumbs {
+    -fx-background-color: -mot-panel; -fx-background-radius: 20;
+    -fx-border-color: -mot-border; -fx-border-radius: 20; -fx-padding: 4 10;
+    -fx-effect: dropshadow(gaussian, rgba(25,35,70,0.10), 12, 0, 0, 2);
+}
+.button.crumb { -fx-padding: 3 8; -fx-text-fill: -mot-muted; }
+.button.crumb-current { -fx-text-fill: -mot-accent; -fx-font-weight: bold; }
+.child-badge { -fx-text-fill: #3E63DD; -fx-font-weight: bold; -fx-font-size: 13px; }
+
+/* Convertisseur Texte -> MOT : contrôles complémentaires */
+.combo-box {
+    -fx-background-color: -mot-bg; -fx-background-radius: 10;
+    -fx-border-color: -mot-border; -fx-border-radius: 10;
+}
+.combo-box .list-cell { -fx-text-fill: -mot-text; -fx-padding: 4 8; }
+.combo-box-popup .list-view { -fx-background-color: -mot-panel; -fx-border-color: -mot-border; }
+.radio-button { -fx-text-fill: -mot-text; }
+.split-pane > .split-pane-divider { -fx-background-color: transparent; -fx-padding: 0 5; }
+
+/* Icônes vectorielles & boutons mis en avant */
+.icon-svg { -fx-fill: -mot-text; }
+.toggle-button:selected .icon-svg, .button.primary .icon-svg { -fx-fill: white; }
+.button.accent-soft {
+    -fx-background-color: -mot-accent-soft;
+    -fx-text-fill: -mot-accent;
+    -fx-font-weight: bold;
+}
+.button.accent-soft .icon-svg { -fx-fill: -mot-accent; }
+.button.accent-soft:hover { -fx-background-color: -mot-accent; -fx-text-fill: white; }
+.button.accent-soft:hover .icon-svg { -fx-fill: white; }
+.toolbar-row { -fx-padding: 6 12; }
